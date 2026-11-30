@@ -1,0 +1,15 @@
+{
+  "name": "cs329z-episodes-01-03-slides",
+  "private": true,
+  "scripts": {
+    "dev": "slidev slides.md --open",
+    "build": "slidev build slides.md",
+    "build:public": "slidev build slides.md --without-notes",
+    "export": "slidev export slides.md --with-clicks"
+  },
+  "devDependencies": {
+    "@slidev/cli": "52.18.0",
+    "@slidev/theme-default": "0.25.0",
+    "playwright-chromium": "1.58.2"
+  }
+}

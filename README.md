@@ -13,6 +13,7 @@ Personal notes and course summaries for [Stanford CS 329Z: Engineering AI Agents
 | 5 | Frameworks & Orchestration | [Episode 5 notes](episode-05-notes.md) | [Episode 5 summary](episode-05-course-summary.md) |
 | 6 | Agent Design Patterns & Scaffolds | [Episode 6 notes](episode-06-notes.md) | [Episode 6 summary](episode-06-course-summary.md) |
 | 7 | Agent Memory Architectures | [Episode 7 notes](episode-07-notes.md) | [Episode 7 summary](episode-07-course-summary.md) |
+| 8 | Multi-Agent Systems | [Episode 8 notes](episode-08-notes.md) | [Episode 8 summary](episode-08-course-summary.md) |
 
 ## How to use this repository
 
@@ -35,3 +36,5 @@ Use `episode-XX-notes.md` for your own notes. The `episode-XX-course-summary.md`
 - [Lecture 6 recording](https://www.youtube.com/watch?v=JC_pLC5EX_w)
 - [Lecture 7 slides](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf)
 - [Lecture 7 recording](https://www.youtube.com/watch?v=qh5tP6PBZ6U)
+- [Lecture 8 slides](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf)
+- [Lecture 8 recording](https://www.youtube.com/watch?v=TlX_ft_PQIM)

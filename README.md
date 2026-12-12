@@ -12,6 +12,7 @@ Personal notes and course summaries for [Stanford CS 329Z: Engineering AI Agents
 | 4 | Tool Use | [Episode 4 notes](episode-04-notes.md) | [Episode 4 summary](episode-04-course-summary.md) |
 | 5 | Frameworks & Orchestration | [Episode 5 notes](episode-05-notes.md) | [Episode 5 summary](episode-05-course-summary.md) |
 | 6 | Agent Design Patterns & Scaffolds | [Episode 6 notes](episode-06-notes.md) | [Episode 6 summary](episode-06-course-summary.md) |
+| 7 | Agent Memory Architectures | [Episode 7 notes](episode-07-notes.md) | [Episode 7 summary](episode-07-course-summary.md) |
 
 ## How to use this repository
 
@@ -32,3 +33,5 @@ Use `episode-XX-notes.md` for your own notes. The `episode-XX-course-summary.md`
 - [Lecture 5 demo code](https://github.com/cs329z/lecture5-frameworks)
 - [Lecture 6 slides](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)
 - [Lecture 6 recording](https://www.youtube.com/watch?v=JC_pLC5EX_w)
+- [Lecture 7 slides](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf)
+- [Lecture 7 recording](https://www.youtube.com/watch?v=qh5tP6PBZ6U)

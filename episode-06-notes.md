@@ -13,3 +13,5 @@
 - **Parallelization:** Divide independent work among multiple threads.
 - **Orchestrator–workers:** Identify subtasks and dispatch workers to complete them.
 - **Evaluator–optimizer:** Generate an output, critique or respond to it, and iterate on the result.
+
+![Recap of five workflow patterns, their composability, and a calendar workflow diagram](images/episode-06-workflow-patterns-recap.png)
